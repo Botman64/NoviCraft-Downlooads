@@ -264,7 +264,7 @@ element {
 
 element {
   button_element_executable_block_identifier = dd7d1705-eaf4-47b8-8fe8-da8abf5c9796-1761696261438
-  [executable_action_instance:e6e201ca-6266-431d-9e85-47a0b9a0c480-1761697553499][action_type:joinserver] = 195.26.245.176:25565
+  [executable_action_instance:e6e201ca-6266-431d-9e85-47a0b9a0c480-1761697553499][action_type:joinserver] = mc.playnovicraft.com
   [executable_block:dd7d1705-eaf4-47b8-8fe8-da8abf5c9796-1761696261438][type:generic] = [executables:e6e201ca-6266-431d-9e85-47a0b9a0c480-1761697553499;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
